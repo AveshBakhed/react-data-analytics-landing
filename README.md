@@ -1,12 +1,44 @@
-# React + Vite
+# 📊 React Data Analytics Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern **responsive SaaS landing page** built with **React**, **Vite**, and **Tailwind CSS**.  
+This project is **frontend-only (UI focused)** and demonstrates a clean, mobile-friendly design for a **Data Analytics SaaS product**.
 
-Currently, two official plugins are available:
+🔗 **Live Demo:** [React Data Analytics Landing](https://aveshbakhed.github.io/react-data-analytics-landing/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- ⚛️ **React 19** – Component-based UI library
+- ⚡ **Vite** – Next-gen fast development bundler
+- 🎨 **Tailwind CSS** – Utility-first CSS framework for styling
+- 📦 **gh-pages** – Deploy static site to GitHub Pages
+
+---
+
+## ✨ Features
+
+- 📱 **Fully Responsive Design** – Works seamlessly on desktop, tablet, and mobile
+- 🎨 **Modern UI** – Styled with Tailwind utilities
+- 🖼️ **Sections Included:**
+
+  - Hero section with CTA
+  - Services / Features section
+  - Pricing plans (Single / Double / Triple users)
+  - Newsletter subscription form
+  - Footer with navigation links
+
+- ⚡ **Fast Build & Deployment** with Vite + GitHub Pages
+- 📝 **Clean folder structure** – easy to extend with more components
+
+---
+
+## 🛠️ Installation & Setup
+
+Follow these steps to run the project locally:
+
+1. **Clone the repo**
+   ```bash
+   git clone https://github.com/<your-username>/react-data-analytics-landing.git
+   cd react-data-analytics-landing
+   ```
